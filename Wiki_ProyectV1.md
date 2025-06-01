@@ -1,4 +1,4 @@
-# Wiki - Proyecto Web Restaurante
+# _**Wiki - Proyecto del Restaurante**_
 
 Bienvenido a la Wiki del Proyecto Web del Restaurante de Comida Rápida.
 
